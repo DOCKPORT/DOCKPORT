@@ -4,7 +4,7 @@
 
 - Building **standalone desktop applications with dedicated GUI**. 
 - Primary languages: **Python** and **Rust**.
-- **SQLite** database development.
+- **SQLite** and **Turso** database development.
 - **Linux-only** environment and target platform.
 - Main codebases are **proprietary**, but I gradually release **open-source** projects.
 - Build **webapps** occasionally.
@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <td valign="middle"><strong>Databases</strong></td>
-    <td valign="middle"><img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"></td>
+    <td valign="middle"><img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/-Turso-000000?style=flat-square&logo=turso&logoColor=4FF8D2" alt="Turso"></td>
   </tr>
   <tr>
     <td valign="middle"><strong>OS</strong></td>
