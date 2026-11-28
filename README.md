@@ -27,7 +27,7 @@
   </tr>
   <tr>
     <td valign="middle"><strong>Databases</strong></td>
-    <td valign="middle"><img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/-Turso-000000?style=flat-square&logo=turso&logoColor=4FF8D2" alt="Turso"></td>
+    <td valign="middle"><img src="https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"> <img src="https://img.shields.io/badge/-Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black" alt="Turso"></td>
   </tr>
   <tr>
     <td valign="middle"><strong>OS</strong></td>
