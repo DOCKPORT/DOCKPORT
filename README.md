@@ -6,7 +6,7 @@
 - Primary languages: **Python** and **Rust**.
 - **SQLite** and **Turso** database development.
 - **Linux-only** environment and target platform.
-- **Open-source** maxi.
+- **Open-source** maximalist.
 - Build **webapps** occasionally.
 
 
